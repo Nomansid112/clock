@@ -1,0 +1,208 @@
+body{
+   
+    background-color: rgb(82, 164, 136);
+  }
+
+
+.clock{
+  border-width: 12px;
+  border-style: solid;
+  border-color: rgb(39, 38, 37);
+    border-radius: 180px;
+    width: 250px;
+    height: 250px;
+    background-color: rgb(142, 178, 216);
+    margin: 450px;
+    margin-top: 100px;
+    padding: 50px;
+    position: relative;
+    box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.3);
+}
+.box1{
+    h1{text-align:center;
+    font-weight: 900;}
+    position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 60px;
+  top: 5px;
+  right: 148px;
+}
+.box2{
+    
+ position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 60px;
+  top: 16px;
+  right: -80px;
+}
+.box3{
+     
+    position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216); 
+    width: 60px;
+  height: 60px;
+  top: 50px;
+  right: -50px;
+}
+.box4{
+
+    position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 60px;
+  top: 65px;
+  right: -15px;
+}
+.box5{
+    position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 60px;
+  top: 65px;
+  left: -13px;
+}
+.box6{
+    position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 60px;
+  bottom: -60px;
+  left: -40px;
+}
+.box7{
+    position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 60px;
+  bottom: -25px;
+  right: 83px;
+}
+.box8{
+    position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 60px;
+  bottom: 25px;
+  right: 80px;
+}
+.box9{
+    position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 70px;
+  bottom: 40px;
+  left: -47px;
+}
+.box10{
+    position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 60px;
+  bottom: 80px;
+  left: -17px;
+}
+.box11{
+
+    position: absolute;
+    border-radius: 50px;
+    background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 60px;
+  top  : -70px;
+  left: 15px;
+}
+.box12{
+    position: absolute;
+    border-radius: 50px;
+   background-color: rgb(142, 178, 216);
+    width: 60px;
+  height: 60px;
+  top  : -50px;
+  left: 45px;
+}
+h2{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+  text-align:center;
+  font-size: xx-large;margin-top: 10px ;
+}
+h3{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+      text-align:center;
+      font-size: xx-large;margin-top: 10px ;
+    }
+  h4{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+   text-align: center;font-size: xx-large;margin-top: 10px ;
+}
+h5{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+  text-align: center; margin-top: 10px ;font-size: xx-large;
+}
+h6{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+  text-align: center;margin-top: 10px ;font-size: xx-large;
+}
+H1{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+  text-align: center;margin-top: 10px ;font-size: xx-large;
+}
+H2{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+  text-align: center;margin-top: 10px ;font-size: xx-large;
+}
+H3{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+  text-align: center;margin-top: 10px ;font-size: xx-large;
+}
+H4{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+  text-align: center;margin-top: 10px ;font-size: xx-large;
+}
+H5{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+  text-align: center;margin-top: 10px ;font-size: xx-large;
+}
+H6{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-weight: 900;
+  text-align: center;margin-top: 10px ;font-size: xx-large;
+}
+.hands{
+  position: absolute;
+  background-color: rgb(207, 21, 21);
+  width: 6px;
+  height: 100px;
+  top: 65px; 
+  left: calc(150% - 0px);
+  transform: rotate(-20deg);
+}
+.hours{position: absolute;
+  transform: rotate(75deg);
+  background-color: #f2f2f2;
+   width: 6px;
+  height: 80px;
+  top: 110px; 
+  left: calc(250% - 3px);
+}
+.dot{
+  position: absolute;
+  background-color: rgb(10, 2, 5);
+  width: 12px;
+  height: 12px;
+  border-radius: 110px;
+  right: -57px;
+  top: 155px;
+}
